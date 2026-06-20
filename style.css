@@ -1,0 +1,152 @@
+html{
+    scroll-behavior: smooth;
+}
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+nav{
+    background: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+}
+
+nav ul li{
+    margin-left: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+.hero{
+    text-align: center;
+    padding: 100px 20px;
+    height: 90vh;
+    background: linear-gradient(to right,#0f172a,#2563eb);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p{
+    margin-bottom: 20px;
+}
+
+button{
+    padding: 10px 20px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer{
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 100px;
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+    nav{
+        flex-direction: column;
+    }
+
+    nav ul{
+        flex-direction: column;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    nav ul li{
+        margin: 10px 0;
+    }
+
+    .hero h1{
+        font-size: 32px;
+    }
+}
+.about,
+.Services,
+.contact{
+    padding: 60px 20px;
+    text-align: center;
+}
+.about h2,
+.Services h2,
+.contact h2{
+    margin-bottom: 20px;
+    color: #1f2a44;
+}
+
+.about p,
+.contact p{
+    max-width: 800px;
+    margin: auto;
+}
+.service-box{
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.service-box h3{
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.services-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact input,
+.contact textarea{
+    width: 300px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.contact button{
+    padding: 12px 30px;
+    background: #1f2a44;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact button:hover{
+    background: #0d1b2a;
+}
